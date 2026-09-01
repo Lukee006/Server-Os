@@ -1,0 +1,19 @@
+===BEGIN LAB1 SUBMISSION===
+student_id: 6705140016
+timestamp: 2026-09-01T07:42:13Z
+hostname: ubuntu
+---[user: getent passwd]---
+deven867:x:1001:1001::/home/deven867:/bin/sh
+---[group: getent group]---
+netadmins:x:1001:
+---[user-in-group: id]---
+uid=1001(deven867) gid=1001(netadmins) groups=1001(netadmins)
+---[file stat: home file mode/owner]---
+/home/deven867/report_8886.txt mode=750 owner=deven867 group=netadmins
+---[sshd effective config]---
+port 2475
+permitrootlogin no
+passwordauthentication no
+---[integrity]---
+sshd_sha256: 4069e8898aa5181b87ab8faa6a4b116acfcecf43b476b8eabb1f6f34e50b4992
+===END LAB1 SUBMISSION===
